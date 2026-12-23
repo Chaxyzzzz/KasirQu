@@ -1,0 +1,6 @@
+# KasirQu Official Public Website — robots.txt
+# Verifikasi domain final setelah GitHub Pages aktif pada repositori https://github.com/Chaxyzzzz/KasirQu
+User-agent: *
+Allow: /
+
+Sitemap: https://chaxyzzzz.github.io/KasirQu/sitemap.xml
