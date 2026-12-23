@@ -1,138 +1,108 @@
-<div align="center">
-  <img src="assets/images/logo-kasirqu-sidebar.png" alt="Logo KasirQu" width="72" height="72">
-  <h1>KasirQu</h1>
-  <p>Sistem manajemen kasir terpadu untuk kedai kopi dan restoran.</p>
-  <p>
-    <a href="https://chaxyzzzz.github.io/KasirQu/">Website Publik</a>
-    &nbsp;&middot;&nbsp;
-    <a href="https://chaxyzzzz.github.io/KasirQu/features.html">Fitur</a>
-    &nbsp;&middot;&nbsp;
-    <a href="https://chaxyzzzz.github.io/KasirQu/guide.html">Panduan</a>
-    &nbsp;&middot;&nbsp;
-    <a href="https://chaxyzzzz.github.io/KasirQu/pricing.html">Harga</a>
-    &nbsp;&middot;&nbsp;
-    <a href="https://chaxyzzzz.github.io/KasirQu/download.html">Download</a>
-  </p>
-</div>
+# KasirQu
+
+Sistem manajemen kasir terpadu untuk kedai kopi dan restoran.
+
+Website publik: [https://chaxyzzzz.github.io/KasirQu/](https://chaxyzzzz.github.io/KasirQu/)
 
 ---
 
-## Tentang KasirQu
+## Overview
 
-**KasirQu** adalah sistem manajemen operasional kasir (*Point of Sale*) yang dirancang khusus untuk kedai kopi, kafe, dan restoran dengan arsitektur *offline-first* berbasis penyimpanan lokal SQLite. Seluruh alur kerja harian disatukan dalam satu aplikasi yang terintegrasi, dengan antarmuka bersih berlatar putih (`#FFFFFF`) dan aksen hijau gelap KasirQu (`#404E3B`).
+**KasirQu** adalah sistem operasional kasir (*Point of Sale*) untuk kedai kopi, kafe, kedai minuman, dan restoran. Aplikasi ini dirancang agar ringan, bersih, dan mudah dioperasikan dalam aktivitas kasir sehari-hari tanpa bergantung pada koneksi internet (*offline-first*).
 
-Kemampuan utama yang tercakup dalam ekosistem KasirQu:
+Fokus utama KasirQu adalah menyatukan pencatatan transaksi kasir, pengelolaan menu dan pelanggan, pengaturan meja, antrean dapur, pembukuan keuangan, pelaporan penjualan, hingga rekonsiliasi shift harian dalam satu sistem yang konsisten dengan tampilan putih (`#FFFFFF`) dan aksen hijau gelap KasirQu (`#404E3B`).
 
-- **Kasir / POS:** Pencarian menu cepat, dukungan layanan *Dine-in*, *Takeaway*, dan *Delivery*, varian serta *modifier*, potongan diskon, perhitungan pajak & biaya layanan, pembayaran terpisah (*split payment*), serta fitur tahan pesanan (*hold*).
-- **Manajemen Meja & Dapur (KDS):** Pengaturan status serta denah meja dan antrean *Kitchen Display System* terpadu pada perangkat yang sama.
-- **Katalog Menu & Pelanggan:** Pengelolaan daftar produk, kategori, SKU/kode opsional, galeri ilustrasi lokal, serta pencatatan data dan riwayat belanja pelanggan.
-- **Riwayat Transaksi & Struk:** Penelusuran nota historis, pembatalan maupun *refund* terkawal, serta cetak struk thermal (`58 mm` / `80 mm`) dan PDF.
-- **Keuangan, Laporan & Shift Kasir:** Buku besar pemasukan dan pengeluaran usaha, arus kas, laporan penjualan dengan ekspor CSV serta PDF A4, hingga rekonsiliasi pembukaan dan penutupan shift harian.
-- **Pengaturan & Cadangan Data:** Konfigurasi profil usaha, preferensi operasional, serta fitur pencadangan (*backup*) dan pemulihan (*restore*) database lokal.
+## Dashboard Preview
 
----
+<img src="assets/images/screens/dashboard-clean.png" alt="KasirQu Dashboard" width="100%">
 
-## Dokumentasi Visual
+*KasirQu Dashboard*
 
-Tangkapan layar antarmuka aktual dari modul operasional KasirQu:
+## Core Features
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/images/screens/dashboard-clean.png" alt="Tampilan Dashboard KasirQu" width="100%">
-      <br>
-      <sub><strong>Dashboard</strong> — Ringkasan omzet bersih, tren harian WIB, dan komposisi metode pembayaran.</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/images/screens/pos-clean.png" alt="Tampilan Kasir / POS KasirQu" width="100%">
-      <br>
-      <sub><strong>Kasir / POS</strong> — Pemilihan menu, filter kategori, keranjang pesanan, dan tipe layanan.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/images/screens/transactions-clean.png" alt="Tampilan Riwayat Transaksi KasirQu" width="100%">
-      <br>
-      <sub><strong>Riwayat Transaksi</strong> — Daftar transaksi terfilter dengan pelacakan status dan detail nota.</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/images/screens/products-clean.png" alt="Tampilan Manajemen Produk KasirQu" width="100%">
-      <br>
-      <sub><strong>Manajemen Produk</strong> — Pengaturan menu, kategori, SKU/kode, harga jual, dan ketersediaan.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/images/screens/finance-clean.png" alt="Tampilan Keuangan KasirQu" width="100%">
-      <br>
-      <sub><strong>Keuangan &amp; Pengeluaran</strong> — Pemantauan arus kas, pendapatan usaha, pengeluaran, dan saldo akun.</sub>
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/images/screens/reports-clean.png" alt="Tampilan Laporan Bisnis KasirQu" width="100%">
-      <br>
-      <sub><strong>Laporan Bisnis</strong> — Grafik performa penjualan harian dan ekspor laporan CSV maupun PDF A4.</sub>
-    </td>
-  </tr>
-</table>
+- **Dashboard:** Ringkasan omzet penjualan bersih, total transaksi, rata-rata transaksi, grafik tren harian (WIB), komposisi metode pembayaran, produk terlaris, dan daftar transaksi terbaru.
+- **Kasir / POS:** Pencarian menu cepat (nama, SKU/kode opsional, atau barcode string opsional), kategori, varian serta *modifier*, layanan *Dine-in*, *Takeaway*, dan *Delivery*, diskon, perhitungan pajak & biaya layanan, penahanan pesanan (*hold*), dan *split payment*.
+- **Riwayat Transaksi:** Penelusuran transaksi berdasarkan periode dan pencarian cepat, detail nota historis, pencetakan struk thermal (`58 mm` / `80 mm`) maupun PDF, serta pencatatan pembatalan dan *refund*.
+- **Manajemen Produk:** Pengelolaan katalog menu, kategori, grup *modifier*, harga jual, arsip produk, serta dukungan galeri ilustrasi lokal.
+- **Manajemen Pelanggan:** Penyimpanan profil pelanggan dan akumulasi riwayat transaksi yang terhubung langsung dengan layar kasir.
+- **Manajemen Meja:** Pengaturan status serta tata ruang denah meja 2D dan 3D (dapat diaktifkan atau dinonaktifkan sesuai kebutuhan operasional).
+- **Kitchen Display System:** Antrean pesanan dapur terpadu pada perangkat yang sama untuk memantau status persiapan hingga selesai disajikan.
+- **Keuangan:** Pencatatan pemasukan usaha (POS dan non-POS), pengeluaran, daftar saldo akun kas/bank, grafik arus kas, dan riwayat mutasi buku besar.
+- **Laporan Bisnis:** Pelaporan penjualan, produk, metode bayar, keuangan, dan pelanggan lengkap dengan opsi ekspor CSV serta PDF A4.
+- **Shift dan Kas Harian:** Pengelolaan buka shift, pencatatan kas masuk/keluar selama shift, serta penutupan dan rekonsiliasi kas harian.
+- **Pengaturan:** Konfigurasi profil toko, preferensi operasional, pajak & layanan, metode pembayaran, format struk, serta pengaturan akun tunggal.
+- **Backup dan Pemulihan Data:** Pembuatan cadangan database lokal dan pemulihan tervalidasi melalui modul Pengaturan.
 
----
+## Technology
 
-## Struktur Repository
+- **Website Publik (`gh-pages`):** HTML5, CSS3 (Custom Properties tanpa framework CSS eksternal), dan Vanilla JavaScript yang disajikan secara statis melalui GitHub Pages.
+- **Aplikasi KasirQu:** PHP (PHP 8.3+), SQLite melalui ekstensi PDO SQLite (`pdo_sqlite`), serta antarmuka HTML5, CSS3, dan Vanilla JavaScript.
+- **Konfigurasi Desktop Packaging:** Berkas konfigurasi awal Electron dan Electron Builder disiapkan di proyek inti; runtime desktop dan paket installer `.exe` belum dibundel atau dirilis secara publik pada tahap ini.
 
-Struktur berkas pada branch publik `gh-pages`:
+## Project Structure
 
-```mermaid
-flowchart LR
-    Root["KasirQu Website (gh-pages)"] --> Pages["Halaman Publik"]
-    Root --> Guides["Dokumentasi (guides/)"]
-    Root --> Assets["Aset Website (assets/)"]
-    Root --> Config["Konfigurasi Root"]
+Struktur berkas website publik yang tersedia pada branch `gh-pages`:
 
-    Pages --> P1["index · features · guide · pricing · download · privacy · changelog"]
-
-    Guides --> G1["Operasional: getting-started · login · dashboard · pos · tables · kitchen · transactions"]
-    Guides --> G2["Bisnis & Sistem: products · customers · finance · reports · shifts · settings · backup-restore · troubleshooting"]
-
-    Assets --> A1["css/ & js/: style · animations · responsive · config · navigation · purchase · main"]
-    Assets --> A2["images/ & icons/: logo resmi, foto produk, 24 screenshot UI, favicon"]
-
-    Config --> C1[".nojekyll · favicon.ico · robots.txt · sitemap.xml · README.md"]
+```text
+KasirQu/
+├── .nojekyll
+├── assets/
+│   ├── css/
+│   ├── icons/
+│   ├── images/
+│   └── js/
+├── guides/
+├── changelog.html
+├── download.html
+├── favicon.ico
+├── features.html
+├── guide.html
+├── index.html
+├── pricing.html
+├── privacy.html
+├── robots.txt
+├── sitemap.xml
+└── README.md
 ```
 
----
+## Application Workflow
 
-## Teknologi
+Alur operasional di dalam aplikasi KasirQu berlangsung fleksibel sesuai kebutuhan usaha, dengan pola umum sebagai berikut:
 
-Website publik KasirQu dibangun secara statis tanpa ketergantungan framework eksternal:
+1. Pengguna masuk ke aplikasi menggunakan akun kasir utama lokal.
+2. Menyiapkan menu produk, kategori, pelanggan, serta preferensi operasional (termasuk mengaktifkan Manajemen Meja atau Kitchen Display System bila diperlukan).
+3. Membuka shift kasir harian, lalu mencatat pesanan melalui **Kasir / POS**.
+4. Mengelola antrean dapur pada **Kitchen Display System** bila diaktifkan.
+5. Menyelesaikan pembayaran dan menerbitkan struk thermal atau PDF.
+6. Meninjau nota dan status transaksi di **Riwayat Transaksi**.
+7. Memantau arus kas dan kinerja penjualan melalui **Keuangan** serta **Laporan Bisnis**.
+8. Menutup rekonsiliasi shift kasir dan melakukan pencadangan database lokal secara berkala.
 
-- **HTML5**: Struktur semantik untuk halaman utama dan 15 artikel dokumentasi panduan.
-- **CSS3**: Desain berbasis CSS Custom Properties (`style.css`), transisi halus dengan dukungan *reduced motion* (`animations.css`), serta penyesuaian responsif desktop hingga mobile (`responsive.css`).
-- **Vanilla JavaScript**: Konfigurasi terpusat (`config.js`), navigasi dan menu seluler (`navigation.js`), sinkronisasi data pemesanan (`purchase.js`), serta pencarian panduan dan interaksi halaman (`main.js`).
-- **GitHub Pages**: Layanan hosting statis langsung dari root branch `gh-pages` dengan konfigurasi `.nojekyll`.
+## Platform Support
 
----
+- **Website Publik KasirQu:** Aktif dan dapat diakses melalui browser desktop maupun mobile di [https://chaxyzzzz.github.io/KasirQu/](https://chaxyzzzz.github.io/KasirQu/).
+- **Aplikasi KasirQu (Lingkungan Web Lokal):** Berjalan secara lokal pada sistem berbasis Windows dengan runtime PHP dan SQLite.
+- **Installer Desktop Windows:** Belum dirilis secara publik pada repositori ini; informasi rilis dan pengiriman resmi tersedia pada halaman Harga dan Download.
+- **Platform Lain (Android, iOS, HarmonyOS):** Tidak tersedia dukungan aplikasi native. Antarmuka web dirancang responsif pada layar tablet maupun browser mobile, tetapi belum ada rilis aplikasi mobile maupun desktop multi-platform.
 
-## Panduan Akses
+## Privacy & Data Handling
 
-Tautan langsung menuju halaman resmi website publik KasirQu:
+- **Data Operasional & Transaksi:** Seluruh catatan penjualan, menu, pelanggan, meja, antrean dapur, keuangan, shift kasir, dan pengaturan disimpan secara lokal pada database SQLite di perangkat pengguna. Aplikasi kasir tidak mengirim data operasional ke server eksternal.
+- **Backup & Pemulihan:** Pencadangan dan pemulihan database dijalankan secara lokal di perangkat pengguna.
+- **Website Publik Statis:** Halaman pada branch `gh-pages` bersifat statis tanpa pelacak iklan pihak ketiga. Untuk pembelian dan pengiriman installer, pemesanan diproses langsung melalui kanal resmi tanpa menggabungkan catatan pembelian ke database kasir lokal.
+- **Kebijakan Lengkap:** Informasi privasi lengkap tersedia pada halaman [Privacy Policy](https://chaxyzzzz.github.io/KasirQu/privacy.html).
 
-| Halaman | Deskripsi | Tautan |
-|---|---|---|
-| **Website KasirQu** | Halaman utama pengenalan produk dan ringkasan alur operasional | [chaxyzzzz.github.io/KasirQu](https://chaxyzzzz.github.io/KasirQu/) |
-| **Halaman Fitur** | Rincian modul POS, KDS, meja, keuangan, laporan, dan shift | [features.html](https://chaxyzzzz.github.io/KasirQu/features.html) |
-| **Panduan Penggunaan** | Direktori dokumentasi lengkap dan 15 artikel operasional | [guide.html](https://chaxyzzzz.github.io/KasirQu/guide.html) |
-| **Halaman Harga** | Informasi paket resmi dan alur pemesanan aplikasi | [pricing.html](https://chaxyzzzz.github.io/KasirQu/pricing.html) |
-| **Halaman Unduhan** | Informasi mekanisme pengiriman installer resmi setelah konfirmasi | [download.html](https://chaxyzzzz.github.io/KasirQu/download.html) |
-| **Catatan Perubahan** | Riwayat rilis dan pembaruan informasi aplikasi | [changelog.html](https://chaxyzzzz.github.io/KasirQu/changelog.html) |
-| **Kebijakan Privasi** | Penjelasan penyimpanan data lokal SQLite dan situs statis | [privacy.html](https://chaxyzzzz.github.io/KasirQu/privacy.html) |
+## Credits
 
----
+- **Creator:** Zakky Mubaraq
+- **Developer:** Xodetech
+- **Project:** KasirQu
 
-## Informasi Proyek
+## Documentation
 
-| Atribut | Keterangan |
-|---|---|
-| **Nama proyek** | KasirQu Website |
-| **Repository** | [Chaxyzzzz/KasirQu](https://github.com/Chaxyzzzz/KasirQu) |
-| **Branch publik** | `gh-pages` |
-| **Pengembang** | Xodetech |
+- **Website:** [https://chaxyzzzz.github.io/KasirQu/](https://chaxyzzzz.github.io/KasirQu/)
+- **Features:** [https://chaxyzzzz.github.io/KasirQu/features.html](https://chaxyzzzz.github.io/KasirQu/features.html)
+- **User Guide:** [https://chaxyzzzz.github.io/KasirQu/guide.html](https://chaxyzzzz.github.io/KasirQu/guide.html)
+- **Pricing:** [https://chaxyzzzz.github.io/KasirQu/pricing.html](https://chaxyzzzz.github.io/KasirQu/pricing.html)
+- **Download:** [https://chaxyzzzz.github.io/KasirQu/download.html](https://chaxyzzzz.github.io/KasirQu/download.html)
+- **Privacy Policy:** [https://chaxyzzzz.github.io/KasirQu/privacy.html](https://chaxyzzzz.github.io/KasirQu/privacy.html)
